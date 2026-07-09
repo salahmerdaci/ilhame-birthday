@@ -17,15 +17,15 @@ export const QUEEN_PORTRAIT = [
   'https://cataas.com/cat/GSectWVNRGOVZhDC?width=720',
 ]
 
-// Birthday: June 25, 2026 (month is 0-indexed: 5 = June)
-export const CORONATION_DATE = new Date(2026, 5, 25, 0, 0, 0)
+// Birthday: May 24, 2026 (month is 0-indexed: 4 = May) — already passed
+export const CORONATION_DATE = new Date(2026, 4, 24, 0, 0, 0)
 
 // Breaking news ticker headlines
 export const HEADLINES = [
   'BREAKING: Cats of the internet elect Ilhame as Supreme Leader in historic landslide',
   'Dogs file formal complaint — complaint marked as "cute" and dismissed',
   'World yarn reserves placed under royal protection, effective immediately',
-  'June 25 declared a planetary holiday; all calendars have been notified',
+  'May 24 declared a planetary holiday; all calendars have been notified',
   'Laser pointer industry pledges allegiance to the Crown',
   'ROYAL DECREE: all empty boxes are now property of Her Majesty',
   'Catnip stocks up 9,000% on coronation news',
@@ -44,9 +44,9 @@ export const ELECTION_FOOTNOTE =
 
 // The Royal Decree
 export const DECREE_ARTICLES = [
-  'Article 1 — Ilhame is hereby crowned SUPREME LEADER OF ALL CATS, effective June 25, forever. No take-backs.',
+  'Article 1 — Ilhame is hereby crowned SUPREME LEADER OF ALL CATS, effective May 24, forever. No take-backs.',
   'Article 2 — Her Majesty’s birthday is now a planetary holiday. Cake is mandatory. Vegetables are banned until further notice.',
-  'Article 3 — All naps taken on June 25 count double.',
+  'Article 3 — All naps taken on May 24 count double.',
   'Article 4 — Anyone who forgets Her Majesty’s birthday shall be sentenced to 100 hours of belly-rub duty.',
   'Article 5 — The Queen shall receive unlimited memes, snacks, and emotional support cats. In that order, or all at once.',
 ]
@@ -133,7 +133,7 @@ export const OATH_LINES = [
   '…to never leave her on "seen";',
   '…to send her only the finest memes, daily;',
   '…to remind her she’s the best, even when she already knows;',
-  '…and to NEVER, EVER forget June 25.',
+  '…and to NEVER, EVER forget May 24.',
 ]
 
 export const OATH_BASE_COUNT = 8427193
@@ -159,7 +159,7 @@ export const FOOTER_PS =
 
 // Footer fine print
 export const FOOTER_LINES = [
-  '© June 25 — The Internet Cat Union, Local 404. All rights reserved, especially the right to nap.',
+  '© May 24 — The Internet Cat Union, Local 404. All rights reserved, especially the right to nap.',
   'This website is legally binding in 0 countries and 1 heart.',
   'No dogs were harmed in the making of this monarchy. One was mildly offended.',
   'Royal portraits provided by the Royal Census Bureau (cataas.com).',

@@ -1,7 +1,7 @@
 # 👑 ALL HAIL QUEEN ILHAME
 
 The official website of Her Majesty Queen Ilhame, Supreme Leader of All Cats,
-elected June 25 by a vote of 1,000,000,000 to 1. (The 1 was a dog.)
+elected May 24 by a vote of 1,000,000,000 to 1. (The 1 was a dog.)
 
 ## Run it
 
@@ -13,7 +13,7 @@ npm run dev
 Then open http://localhost:5173
 
 Add `?party` to the URL (http://localhost:5173/?party) to preview
-**coronation day mode** — it turns on automatically at midnight on June 25.
+**coronation day mode** — it turns on automatically at midnight on May 24.
 
 ## Make it personal (do this!)
 
@@ -39,7 +39,7 @@ Secret: clicking the 👑 crown in the hero **5 times** unlocks a hidden message
 - Meow recording: [“Meow of a Siamese cat”](https://commons.wikimedia.org/wiki/File:Meow_of_a_Siamese_cat_-_freemaster2.wav)
   — public domain (CC0), via Wikimedia Commons, bundled as `public/meow.wav`.
 
-## Put it online before June 25
+## Put it online before May 24
 
 The easiest options (all free):
 

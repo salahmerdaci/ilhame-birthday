@@ -9,7 +9,7 @@ export default function Decree() {
       <h2 className="section__title">THE ROYAL DECREE</h2>
 
       <div className="decree reveal">
-        <p className="decree__no">ROYAL DECREE № 25-06</p>
+        <p className="decree__no">ROYAL DECREE № 24-05</p>
         <p className="decree__intro">
           By unanimous vote of the International Union of Cats (Local 404), and
           with the full authority of the Council of Elder Kittens, it is hereby
@@ -28,7 +28,7 @@ export default function Decree() {
             Signed — <strong>General Whiskers</strong>, on behalf of
             1,000,000,000 cats.
             <br />
-            Done at the Palace of Boxes, this 25th day of June.
+            Done at the Palace of Boxes, this 24th day of May.
           </span>
         </div>
 

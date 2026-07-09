@@ -63,7 +63,7 @@ export default function Hero({ countdown }) {
           </div>
         ) : (
           <div className="hero__cd" style={{ '--d': '.55s' }} aria-label="Countdown to coronation day">
-            <p className="hero__cd-label">CORONATION DAY — JUNE 25 — IN:</p>
+            <p className="hero__cd-label">CORONATION DAY — MAY 24 — IN:</p>
             <div className="hero__cd-cells">
               <div className="cd-cell"><b>{days}</b><small>days</small></div>
               <div className="cd-cell"><b>{pad(hours)}</b><small>hrs</small></div>
